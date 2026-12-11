@@ -525,7 +525,7 @@
     if (!pixelId || typeof window.fbq !== "function") return;
     window.fbq(kind, name, params || {});
   }
-  const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 41.5 : 29);
+  const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 33.99 : 29);
   if (pixelId) {
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };

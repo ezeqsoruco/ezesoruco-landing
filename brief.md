@@ -86,3 +86,8 @@ Hasta que estén, cada lugar muestra un placeholder visible con la etiqueta `[PE
 - Valor total USD 82,95 (curso 29 + bonos 53,95) → preventa USD 29 (65% OFF) hasta el 8/12. Desde el 9/12: USD 41,50 (50% OFF). "Pago único en tu moneda local". Mockup de oferta: site/assets/img/mockup-oferta.webp. Galería en el orden en que se agregaron los archivos.
 - Galería con 12 capturas reales (Amélie, Bör, Giolitti, Nina) en `site/assets/img/galeria/` (WebP); originales en `originales/`.
 - Sin aviso legal de Meta en el pie. Sin etiqueta [PENDIENTE] sobre el mockup del hero.
+
+## Cambios (11/12/2026)
+- Precio después de la preventa: **USD 33,99** (50% OFF sobre un valor total de USD 67,98).
+- Curso USD 33,99 · Bonos recalculados en proporción para sumar USD 33,99: B1 3,77 · B2 9,46 · B3 5,66 · B4 6,29 · B5 8,81.
+- Hero: pre-titular "Para barberías, centros de estética, consultorios y todo negocio que trabaja con turnos"; titular "Llena tu agenda con una página web que consigue clientes por ti las 24 horas"; subtítulo "Créala tú mismo con IA en 7 pasos y tenla lista para publicar en 15 minutos. Sin saber programar y sin pagarle a una agencia."
