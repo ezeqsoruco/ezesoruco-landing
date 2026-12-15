@@ -26,24 +26,21 @@ window.SITE_CONFIG = {
     // Sección 7 · Autoridad
     fotoEzequiel: "assets/img/ezequiel.webp",
     // Secciones 8 y 12 · Oferta
-    ofertaMockup: "assets/img/mockup-oferta.webp"
+    ofertaMockup: "assets/img/hero-mockup.webp"
   },
 
   // Sección 2 · Galería: capturas de páginas creadas con el método.
   // Se muestran en este orden. Agregá, quitá o reordená libremente. Originales en /originales.
   galeria: [
-    { src: "assets/img/galeria/nina_1.webp", rubro: "Nina · Uñas" },
-    { src: "assets/img/galeria/nina_2.webp", rubro: "Nina · Uñas" },
-    { src: "assets/img/galeria/nina_3.webp", rubro: "Nina · Uñas" },
+    { src: "assets/img/galeria/franbarber_1.webp", rubro: "Fran Barber · Barbería" },
+    { src: "assets/img/galeria/franbarber_2.webp", rubro: "Fran Barber · Barbería" },
+    { src: "assets/img/galeria/kika_1.webp", rubro: "Nails Kika · Uñas" },
+    { src: "assets/img/galeria/kika_2.webp", rubro: "Nails Kika · Uñas" },
     { src: "assets/img/galeria/giolitti_1.webp", rubro: "Giolitti · Heladería" },
-    { src: "assets/img/galeria/giolitti_2.webp", rubro: "Giolitti · Heladería" },
-    { src: "assets/img/galeria/giolitti_3.webp", rubro: "Giolitti · Heladería" },
     { src: "assets/img/galeria/giolitti_4.webp", rubro: "Giolitti · Heladería" },
     { src: "assets/img/galeria/bor_1.webp", rubro: "Bör · Cafetería" },
     { src: "assets/img/galeria/bor_2.webp", rubro: "Bör · Cafetería" },
-    { src: "assets/img/galeria/bor_3.webp", rubro: "Bör · Cafetería" },
-    { src: "assets/img/galeria/amelie_1.webp", rubro: "Amélie · Estética" },
-    { src: "assets/img/galeria/amelie_2.webp", rubro: "Amélie · Estética" }
+    { src: "assets/img/galeria/bor_3.webp", rubro: "Bör · Cafetería" }
   ],
 
   // Sección 10 · Reseñas: SOLO testimonios reales (captura del mensaje + foto de perfil).

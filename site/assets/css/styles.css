@@ -364,7 +364,7 @@ strong,b{font-weight:600;color:var(--text)}
 /* 8 · Oferta */
 .offer::before{content:"";position:absolute;left:50%;top:18%;width:900px;height:700px;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(139,92,255,.24),transparent 62%);pointer-events:none}
 .offer__card,.final__card{position:relative;display:grid;gap:30px;padding:16px 16px 26px;border-radius:32px;background:linear-gradient(180deg,rgba(23,19,36,.92),rgba(12,10,20,.92));border:1px solid rgba(167,139,250,.28);box-shadow:0 0 0 1px rgba(255,255,255,.03) inset,0 60px 120px -40px rgba(139,92,255,.55)}
-.offer__media,.final__media{position:relative;aspect-ratio:1400/995;min-height:0;border-radius:22px;overflow:hidden;background:var(--bg-2)}
+.offer__media,.final__media{position:relative;aspect-ratio:1600/1189;min-height:0;border-radius:22px;overflow:hidden;background:var(--bg-2)}
 .offer__media .ph,.final__media .ph{border-radius:22px}
 .offer__body{padding:0 8px}
 .tag{display:inline-flex;align-items:center;gap:10px;padding:8px 13px;border-radius:99px;background:rgba(139,92,255,.16);border:1px solid rgba(167,139,250,.45);font:500 11.5px/1.25 var(--f-mono);letter-spacing:.06em;color:var(--acc-3)}
