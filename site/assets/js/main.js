@@ -457,7 +457,7 @@
     }
     if (navCta && pastBonos !== navSwapped) {
       navSwapped = pastBonos;
-      navCta.textContent = pastBonos ? "Asegurá tu lugar" : "Ver el temario";
+      navCta.textContent = pastBonos ? "Acceder ahora" : "Ver el temario";
       navCta.setAttribute("href", pastBonos ? "#oferta" : "#temario");
       navCta.classList.toggle("btn--primary", pastBonos);
       navCta.classList.toggle("btn--ghost", !pastBonos);
