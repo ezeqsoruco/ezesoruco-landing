@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
   deadline: "2026-12-08T23:59:00-03:00",
 
   // Precio de preventa: USD 29 (65% OFF sobre el valor total de USD 82,95).
-  // Precio desde el 9 de diciembre (50% OFF sobre el valor total).
-  precioPostPreventa: "USD 33,99",
+  // Precio actual: USD 23 (50% OFF sobre USD 46).
+  precioPostPreventa: "USD 23",
 
   images: {
     // [PENDIENTE] Sección 1 · Hero: mockup de laptop + celular. Ej: "assets/img/hero-mockup.webp"

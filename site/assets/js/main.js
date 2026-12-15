@@ -457,7 +457,7 @@
     }
     if (navCta && pastBonos !== navSwapped) {
       navSwapped = pastBonos;
-      navCta.textContent = pastBonos ? "Asegura tu lugar" : "Ver el temario";
+      navCta.textContent = pastBonos ? "Asegurá tu lugar" : "Ver el temario";
       navCta.setAttribute("href", pastBonos ? "#oferta" : "#temario");
       navCta.classList.toggle("btn--primary", pastBonos);
       navCta.classList.toggle("btn--ghost", !pastBonos);
@@ -525,7 +525,7 @@
     if (!pixelId || typeof window.fbq !== "function") return;
     window.fbq(kind, name, params || {});
   }
-  const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 33.99 : 29);
+  const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 23 : 29);
   if (pixelId) {
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };

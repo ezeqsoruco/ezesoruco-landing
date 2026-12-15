@@ -91,3 +91,11 @@ Hasta que estén, cada lugar muestra un placeholder visible con la etiqueta `[PE
 - Precio después de la preventa: **USD 33,99** (50% OFF sobre un valor total de USD 67,98).
 - Curso USD 33,99 · Bonos recalculados en proporción para sumar USD 33,99: B1 3,77 · B2 9,46 · B3 5,66 · B4 6,29 · B5 8,81.
 - Hero: pre-titular "Para barberías, centros de estética, consultorios y todo negocio que trabaja con turnos"; titular "Llena tu agenda con una página web que consigue clientes por ti las 24 horas"; subtítulo "Créala tú mismo con IA en 7 pasos y tenla lista para publicar en 15 minutos. Sin saber programar y sin pagarle a una agencia."
+
+## Cambios (15/12/2026)
+- Vuelta al voseo en toda la landing.
+- Hero: H1 "Llená tu agenda con una página web que toma turnos y cobra por vos las 24 horas"; subtítulo "Armala vos mismo con IA en 7 pasos y tenela lista en una tarde…". La animación del hero se reemplazó por la imagen del usuario (assets/img/hero-mockup.webp).
+- Dolores: "Pero te frenan pensamientos como..."; la card 05 pasa a "Pierdo turnos por responder tarde o por ausencias."
+- Beneficios: la última card pasa a "Dejarás de perder clientes por responder tarde…".
+- Precio: USD 23 (antes USD 46, 50% OFF). Los bonos ya no muestran valor, solo "Gratis".
+- FAQ nueva: "¿Necesito pagar Claude?" (hace falta la versión paga).
