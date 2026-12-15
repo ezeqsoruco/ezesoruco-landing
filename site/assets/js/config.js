@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
     { src: "assets/img/galeria/franbarber_1.webp", rubro: "Fran Barber · Barbería" },
     { src: "assets/img/galeria/franbarber_2.webp", rubro: "Fran Barber · Barbería" },
     { src: "assets/img/galeria/kika_1.webp", rubro: "Nails Kika · Uñas" },
-    { src: "assets/img/galeria/kika_2.webp", rubro: "Nails Kika · Uñas" },
+    { src: "assets/img/galeria/kika_reserva.webp", rubro: "Nails Kika · Uñas" },
     { src: "assets/img/galeria/giolitti_1.webp", rubro: "Giolitti · Heladería" },
     { src: "assets/img/galeria/giolitti_4.webp", rubro: "Giolitti · Heladería" },
     { src: "assets/img/galeria/bor_1.webp", rubro: "Bör · Cafetería" },
