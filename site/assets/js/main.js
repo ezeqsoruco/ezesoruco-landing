@@ -54,6 +54,31 @@
   })();
   $$("[data-checkout]").forEach((a) => { a.href = checkoutHref; a.rel = "noopener"; });
 
+  /* ---------------- HERO: video con botón de sonido ---------------- */
+  const heroVideo = $("[data-hero-video]");
+  if (heroVideo) {
+    const v = $("video", heroVideo);
+    const btn = $("[data-sound]", heroVideo);
+    const lbl = $("[data-sound-label]", heroVideo);
+    let userPaused = false, unmutedOnce = false;
+    const tryPlay = () => { const p = v.play(); if (p && p.catch) p.catch(() => {}); };
+    if (!reduce) { v.autoplay = true; tryPlay(); }
+    // Pausa fuera de pantalla para no gastar batería
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { if (!userPaused && (!reduce || !v.muted)) tryPlay(); }
+      else v.pause();
+    }, { threshold: 0.2 }).observe(v);
+    btn.addEventListener("click", () => {
+      const on = v.muted;
+      v.muted = !on;
+      if (on && !unmutedOnce) { v.currentTime = 0; unmutedOnce = true; }
+      if (on) { userPaused = false; tryPlay(); }
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      lbl.textContent = on ? "Silenciar" : "Activar sonido";
+    });
+    v.addEventListener("click", () => { if (v.paused) { userPaused = false; tryPlay(); } else { userPaused = true; v.pause(); } });
+  }
+
   /* ---------------- HERO: la página que se arma sola ---------------- */
   const stage = $("#stage");
   const hero = $(".hero");

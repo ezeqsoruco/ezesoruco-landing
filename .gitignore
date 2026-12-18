@@ -16,3 +16,6 @@ originales/
 _work/
 *.mp4
 *.mov
+
+# Videos de la web (sí se suben)
+!site/assets/video/*.mp4
