@@ -7,7 +7,7 @@
    ========================================================== */
 window.SITE_CONFIG = {
   // Checkout (todos los botones de compra van acá)
-  checkoutUrl: "https://pay.ezesoruco.com/checkout/webs-pro-con-inteligencia-artificial",
+  checkoutUrl: "https://ezesoruco.impultienda.ar/checkout",
 
   // ID del píxel de Meta (solo números). Vacío = no se carga.
   metaPixelId: "3489952734544730",
