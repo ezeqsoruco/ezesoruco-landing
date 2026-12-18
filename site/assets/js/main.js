@@ -464,6 +464,7 @@
   /* ---------------- Barra fija (celular) + nav ---------------- */
   const buybar = $("[data-buybar]");
   const bonos = $("#bonos");
+  const temario = $("#temario");
   const nav = $("#nav");
   const navCta = $("[data-nav-cta]");
   const inlineBuys = $$("[data-checkout]").filter((a) => !buybar || !buybar.contains(a));
@@ -472,10 +473,12 @@
   function updateChrome() {
     const vh = innerHeight;
     const pastBonos = bonos ? bonos.getBoundingClientRect().bottom < vh * 0.35 : false;
+    // La barra de compra aparece cuando empieza a verse el temario.
+    const atTemario = temario ? temario.getBoundingClientRect().top < vh * 0.8 : pastBonos;
 
     if (buybar) {
       const buyVisible = inlineBuys.some((a) => { const r = a.getBoundingClientRect(); return r.top < vh && r.bottom > 0; });
-      const show = !isDesktop() && pastBonos && !buyVisible;
+      const show = !isDesktop() && atTemario && !buyVisible;
       buybar.classList.toggle("show", show);
       buybar.setAttribute("aria-hidden", String(!show));
       const a = $("a", buybar); if (a) a.tabIndex = show ? 0 : -1;
