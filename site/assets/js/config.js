@@ -26,7 +26,7 @@ window.SITE_CONFIG = {
     // Sección 7 · Autoridad
     fotoEzequiel: "assets/img/ezequiel.webp",
     // Secciones 8 y 12 · Oferta
-    ofertaMockup: "assets/img/hero-mockup.webp"
+    ofertaMockup: "assets/img/oferta-mockup.webp"
   },
 
   // Sección 2 · Galería: capturas de páginas creadas con el método.
