@@ -1,5 +1,5 @@
 /* =========================================================
-   Tu Web Profesional que Vende 24/7 en Solo 15 Minutos — interacciones
+   Tu Web Profesional que agenda por vos 24/7 — interacciones
    Sin librerías: todo vanilla para que cargue rápido en celular.
    Módulos: Media · Hero (la página que se arma sola) · Galería ·
    Reseñas · Revelados · Contadores · Temario · Cuenta regresiva ·
@@ -520,7 +520,7 @@
   // Eventos: PageView (al cargar), ViewContent (al llegar a la oferta) e
   // InitiateCheckout (clic en un botón de compra). Purchase lo registra la pasarela.
   const pixelId = String(C.metaPixelId || "").trim();
-  const PRODUCTO = "Tu Web Profesional que Vende 24/7 en Solo 15 Minutos";
+  const PRODUCTO = "Tu Web Profesional que agenda por vos 24/7";
   function track(kind, name, params) {
     if (!pixelId || typeof window.fbq !== "function") return;
     window.fbq(kind, name, params || {});

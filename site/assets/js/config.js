@@ -6,7 +6,7 @@
    muestra un placeholder visible con la etiqueta [PENDIENTE].
    ========================================================== */
 window.SITE_CONFIG = {
-  // Checkout de Winnerfy (todos los botones de compra van acá)
+  // Checkout (todos los botones de compra van acá)
   checkoutUrl: "https://pay.ezesoruco.com/checkout/webs-pro-con-inteligencia-artificial",
 
   // ID del píxel de Meta (solo números). Vacío = no se carga.
