@@ -20,13 +20,19 @@ window.SITE_CONFIG = {
   // Precio actual: USD 23 (50% OFF sobre USD 46).
   precioPostPreventa: "USD 23",
 
+  // Lugares que QUEDAN con el 65% OFF. Bajalo en 1 con cada venta real.
+  // En 0 la página avisa que se terminaron: ese día subí el precio también en Impultienda.
+  // Vacío ("") = no se muestra nada.
+  cupos65: 7,
+  precioDespuesCupos: "USD 66",
+
   images: {
     // [PENDIENTE] Sección 1 · Hero: mockup de laptop + celular. Ej: "assets/img/hero-mockup.webp"
     heroMockup: "",
     // Sección 7 · Autoridad
     fotoEzequiel: "assets/img/ezequiel.webp",
     // Secciones 8 y 12 · Oferta
-    ofertaMockup: "assets/img/oferta-mockup.webp"
+    ofertaMockup: "assets/img/oferta-mockup.webp?v=20261221f"
   },
 
   // Sección 2 · Galería: capturas de páginas creadas con el método.

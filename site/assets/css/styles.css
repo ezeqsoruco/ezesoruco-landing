@@ -547,3 +547,13 @@ strong,b{font-weight:600;color:var(--text)}
   .wins{margin:28px 0 28px;gap:10px}
   .win{padding:16px 16px;gap:12px}
 }
+
+/* ===== Lugares con el 65% OFF ===== */
+.cupos{display:flex;align-items:center;gap:10px;margin-top:14px;padding:10px 14px;border-radius:12px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.35);color:#FCD34D;font:600 14.5px/1.35 var(--f-body)}
+.cupos[hidden]{display:none}
+.cupos__dot{flex:none;width:9px;height:9px;border-radius:50%;background:#F59E0B;box-shadow:0 0 0 0 rgba(245,158,11,.6);animation:cupos 1.8s infinite}
+.cupos--final{justify-content:center;max-width:420px;margin:16px auto 0}
+.cupos--fin{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--muted)}
+.cupos--fin .cupos__dot{display:none}
+@keyframes cupos{70%{box-shadow:0 0 0 8px rgba(245,158,11,0)}100%{box-shadow:0 0 0 0 rgba(245,158,11,0)}}
+@media (prefers-reduced-motion:reduce){.cupos__dot{animation:none}}

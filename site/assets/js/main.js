@@ -543,6 +543,24 @@
     }, { passive: true });
   }
 
+  /* ---------------- Lugares con el 65% OFF ---------------- */
+  // Sale de config.js (cupos65). Nunca se inventa ni se reinicia: lo baja el dueño con cada venta.
+  {
+    const n = C.cupos65 === "" || C.cupos65 == null ? NaN : Number(C.cupos65);
+    const despues = String(C.precioDespuesCupos || "").trim();
+    $$("[data-cupos]").forEach((el) => {
+      if (!Number.isFinite(n)) return;
+      const t = $("[data-cupos-txt]", el);
+      if (n > 0) {
+        t.textContent = (n === 1 ? "Queda 1 lugar" : `Quedan ${n} lugares`) + " con el 65% OFF." + (despues ? ` Después vuelve a ${despues}.` : "");
+      } else {
+        t.textContent = "Se terminaron los lugares con el 65% OFF.";
+        el.classList.add("cupos--fin");
+      }
+      el.hidden = false;
+    });
+  }
+
   /* ---------------- Píxel de Meta ---------------- */
   // Se carga después del load para no frenar la página. Sin ID = no se carga.
   // Eventos: PageView (al cargar), ViewContent (al llegar a la oferta) y
