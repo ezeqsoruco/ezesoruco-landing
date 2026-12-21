@@ -532,3 +532,18 @@ strong,b{font-weight:600;color:var(--text)}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .grain{display:none}
 }
+
+/* ===== Vista previa 2026-12-21: página más corta en celular ===== */
+.tl{padding:0 0 26px}
+.tl__t{font-size:clamp(20px,2.6vw,26px)}
+.tl__d{margin-top:6px;font-size:15.5px}
+@media (max-width:759px){
+  .sec{padding:52px 0}
+  .bento{grid-template-columns:1fr 1fr;gap:10px;margin-top:28px}
+  .card{padding:16px 14px 18px}
+  .card__q{font-size:17px;margin-top:10px}
+  .card p{font-size:13.5px;margin-top:8px;line-height:1.45}
+  .timeline{margin-top:32px}
+  .wins{margin:28px 0 28px;gap:10px}
+  .win{padding:16px 16px;gap:12px}
+}

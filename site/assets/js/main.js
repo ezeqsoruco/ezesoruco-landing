@@ -586,7 +586,7 @@
 
   $$("[data-checkout]").forEach((a) => {
     a.addEventListener("click", (e) => {
-      track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "USD" });
+      track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "USD", lugar: a.dataset.checkout || "otro" });
       // Damos 200 ms para que el evento salga antes de ir al checkout.
       if (pixelId && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
         e.preventDefault();
