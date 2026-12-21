@@ -545,9 +545,13 @@
 
   /* ---------------- Píxel de Meta ---------------- */
   // Se carga después del load para no frenar la página. Sin ID = no se carga.
-  // Eventos: PageView (al cargar), ViewContent (al llegar a la oferta) e
-  // InitiateCheckout (clic en un botón de compra). Purchase lo registra la pasarela.
-  const pixelId = String(C.metaPixelId || "").trim();
+  // Eventos: PageView (al cargar), ViewContent (al llegar a la oferta) y
+  // ClicComprar (evento propio: clic en un botón de compra). InitiateCheckout y
+  // Purchase los manda SOLO la pasarela, así cada persona cuenta una vez.
+  // En la compu del dueño (localhost o archivo abierto) el píxel no se carga,
+  // para que las pruebas no se mezclen con los clientes.
+  const enPrueba = location.protocol === "file:" || /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/.test(location.hostname);
+  const pixelId = enPrueba ? "" : String(C.metaPixelId || "").trim();
   const PRODUCTO = "Tu Web Profesional que agenda por vos 24/7";
   function track(kind, name, params) {
     if (!pixelId || typeof window.fbq !== "function") return;
@@ -582,7 +586,7 @@
 
   $$("[data-checkout]").forEach((a) => {
     a.addEventListener("click", (e) => {
-      track("track", "InitiateCheckout", { content_name: PRODUCTO, value: precioActual(), currency: "USD", num_items: 1 });
+      track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "USD" });
       // Damos 200 ms para que el evento salga antes de ir al checkout.
       if (pixelId && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
         e.preventDefault();
