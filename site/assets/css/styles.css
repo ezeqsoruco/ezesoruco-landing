@@ -478,6 +478,14 @@ strong,b{font-weight:600;color:var(--text)}
 .price--row p{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 14px}
 .price--row .price__now{font-size:clamp(40px,7vw,56px);margin:0}
 .price__strike{font:600 22px/1 var(--f-display);color:var(--muted)}
+.final .price--row{position:relative;padding-top:22px;padding-bottom:22px}
+.price__stack span{display:block}
+.price__was{font:500 13px/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.price__was .price__strike{font:600 20px/1 var(--f-display);letter-spacing:0;text-transform:none;margin-left:4px}
+.price__badge{position:absolute;top:-18px;right:-14px;z-index:2;width:78px;height:78px;border-radius:50%;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(140deg,#A47DFF,#6E3FF0);border:2px solid rgba(255,255,255,.22);box-shadow:0 12px 30px -8px rgba(139,92,255,.8);transform:rotate(12deg);color:#fff;text-align:center}
+.is-expired .price__badge.expired-only{display:flex!important}
+.price__badge b{font:800 24px/1 var(--f-display);letter-spacing:-.03em}
+.price__badge small{font:600 11px/1 var(--f-mono);letter-spacing:.12em;margin-top:3px}
 .price__until{font:500 12.5px/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--acc-3);padding:7px 10px;border-radius:999px;background:rgba(139,92,255,.14);border:1px solid rgba(167,139,250,.3)}
 .price ~ .btn--block{margin-top:20px}
 .countdown--sm{width:100%;margin:16px 0 20px}
