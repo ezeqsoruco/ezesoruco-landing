@@ -483,12 +483,12 @@
       buybar.setAttribute("aria-hidden", String(!show));
       const a = $("a", buybar); if (a) a.tabIndex = show ? 0 : -1;
     }
-    if (navCta && pastBonos !== navSwapped) {
-      navSwapped = pastBonos;
-      navCta.textContent = pastBonos ? "Acceder ahora" : "Ver el temario";
-      navCta.setAttribute("href", pastBonos ? "#oferta" : "#temario");
-      navCta.classList.toggle("btn--primary", pastBonos);
-      navCta.classList.toggle("btn--ghost", !pastBonos);
+    if (navCta && atTemario !== navSwapped) {
+      navSwapped = atTemario;
+      navCta.textContent = atTemario ? "Acceder ahora" : "Ver el temario";
+      navCta.setAttribute("href", atTemario ? "#oferta" : "#temario");
+      navCta.classList.toggle("btn--primary", atTemario);
+      navCta.classList.toggle("btn--ghost", !atTemario);
     }
     const y = scrollY;
     // Se esconde al bajar y aparece al subir, con un umbral para que no titile.
