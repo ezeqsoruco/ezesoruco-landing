@@ -20,14 +20,15 @@ window.SITE_CONFIG = {
   deadline: "2026-12-08T23:59:00-03:00",
 
   // Precio de preventa: USD 29 (65% OFF sobre el valor total de USD 82,95).
-  // Precio actual: USD 23 (50% OFF sobre USD 46).
-  precioPostPreventa: "USD 23",
+  // Precio actual en pesos: $27.990 (65% OFF sobre $80.647 = curso $37.990 + bonos $42.657).
+  // Tiene que coincidir SIEMPRE con lo que cobra Impultienda.
+  precioPostPreventa: "$27.990",
 
   // Lugares que QUEDAN con el 65% OFF. Bajalo en 1 con cada venta real.
   // En 0 la página avisa que se terminaron: ese día subí el precio también en Impultienda.
   // Vacío ("") = no se muestra nada.
   cupos65: 7,
-  precioDespuesCupos: "USD 66",
+  precioDespuesCupos: "$80.647",
 
   images: {
     // [PENDIENTE] Sección 1 · Hero: mockup de laptop + celular. Ej: "assets/img/hero-mockup.webp"

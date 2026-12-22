@@ -607,7 +607,8 @@
     document.head.append(s);
   }
 
-  const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 23 : 29);
+  // Para Meta: el mismo precio que se muestra ("$27.990" -> 27990).
+  const precioActual = () => Number(post.replace(/\D/g, "")) || 0;
   if (pixelId) {
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };
@@ -625,7 +626,7 @@
 
     // ViewContent: una sola vez, cuando la sección de la oferta entra en pantalla.
     const oferta = document.getElementById("oferta");
-    const sendView = () => track("track", "ViewContent", { content_name: PRODUCTO, content_category: "Curso online", value: precioActual(), currency: "USD" });
+    const sendView = () => track("track", "ViewContent", { content_name: PRODUCTO, content_category: "Curso online", value: precioActual(), currency: "ARS" });
     if (oferta && "IntersectionObserver" in window) {
       const vio = new IntersectionObserver((ents) => {
         if (ents.some((e) => e.isIntersecting)) { sendView(); clarityEvento("LlegoAlPrecio"); vio.disconnect(); }
@@ -636,7 +637,7 @@
 
   $$("[data-checkout]").forEach((a) => {
     a.addEventListener("click", (e) => {
-      track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "USD", lugar: a.dataset.checkout || "otro" });
+      track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "ARS", lugar: a.dataset.checkout || "otro" });
       clarityEvento("ClicComprar_" + (a.dataset.checkout || "otro"));
       // Damos 200 ms para que el evento salga antes de ir al checkout.
       if (pixelId && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {

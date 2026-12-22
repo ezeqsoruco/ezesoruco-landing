@@ -62,10 +62,10 @@ def quitar_preventa(html):
 # ---------- HTML ----------
 html = quitar_preventa(leer("index.html"))
 html = cambiar(html, 'classList.add("js")', 'classList.add("js", "is-expired")')
-html = cambiar(html, "<span data-post-price>USD [PENDIENTE]</span>", "{{price}}", 3)
-html = cambiar(html, "<s>USD 66</s>", "<s>{{original_price}}</s>")
-html = cambiar(html, '<s class="price__strike">USD 66</s>', '<s class="price__strike">{{original_price}}</s>')
-html = cambiar(html, "en lugar de USD 66,", "en lugar de {{original_price}},")
+html = cambiar(html, "<span data-post-price>$27.990</span>", "{{price}}", 3)
+html = cambiar(html, "<s>$80.647</s>", "<s>{{original_price}}</s>")
+html = cambiar(html, '<s class="price__strike">$80.647</s>', '<s class="price__strike">{{original_price}}</s>')
+html = cambiar(html, "en lugar de $80.647,", "en lugar de {{original_price}},")
 html = cambiar(html, "<b>· 65% OFF</b>", "<b>· <span data-desc>65%</span> OFF</b>")
 html = cambiar(html, "tenés el 65% OFF:", "tenés el <span data-desc>65%</span> OFF:")
 html = cambiar(html, 'aria-label="65% de descuento"><b>65%</b>', 'data-desc-label aria-label="65% de descuento"><b data-desc>65%</b>')
@@ -77,7 +77,7 @@ if n != 4 or "data-checkout" in html:
 config = leer("assets/js/config.js")
 config = cambiar_re(config, r"  // Checkout \(todos.*?(?=  // Lugares que QUEDAN)",
                     "  // El checkout y los precios los maneja Impultienda.\n\n")
-config = cambiar(config, '  precioDespuesCupos: "USD 66",\n', "")
+config = cambiar(config, '  precioDespuesCupos: "$80.647",\n', "")
 config = cambiar(config, "En 0 la página avisa que se terminaron: ese día subí el precio también en Impultienda.",
                  "En 0 la página avisa que se terminaron: ese día subí el precio en Impultienda.")
 
