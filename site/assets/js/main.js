@@ -595,6 +595,18 @@
     if (!pixelId || typeof window.fbq !== "function") return;
     window.fbq(kind, name, params || {});
   }
+
+  // Microsoft Clarity: visitas, grabaciones y mapas de calor. Tampoco se carga en pruebas.
+  // Los mismos momentos que mide Meta van como eventos, para filtrar las grabaciones.
+  const clarityId = enPrueba ? "" : String(C.clarityId || "").trim();
+  const clarityEvento = (nombre) => { if (typeof window.clarity === "function") window.clarity("event", nombre); };
+  if (clarityId) {
+    window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+    const s = document.createElement("script");
+    s.async = true; s.src = "https://www.clarity.ms/tag/" + encodeURIComponent(clarityId);
+    document.head.append(s);
+  }
+
   const precioActual = () => (document.documentElement.classList.contains("is-expired") ? 23 : 29);
   if (pixelId) {
     !function (f, b, e, v, n, t, s) {
@@ -616,7 +628,7 @@
     const sendView = () => track("track", "ViewContent", { content_name: PRODUCTO, content_category: "Curso online", value: precioActual(), currency: "USD" });
     if (oferta && "IntersectionObserver" in window) {
       const vio = new IntersectionObserver((ents) => {
-        if (ents.some((e) => e.isIntersecting)) { sendView(); vio.disconnect(); }
+        if (ents.some((e) => e.isIntersecting)) { sendView(); clarityEvento("LlegoAlPrecio"); vio.disconnect(); }
       }, { threshold: 0.25 });
       vio.observe(oferta);
     } else sendView();
@@ -625,6 +637,7 @@
   $$("[data-checkout]").forEach((a) => {
     a.addEventListener("click", (e) => {
       track("trackCustom", "ClicComprar", { content_name: PRODUCTO, value: precioActual(), currency: "USD", lugar: a.dataset.checkout || "otro" });
+      clarityEvento("ClicComprar_" + (a.dataset.checkout || "otro"));
       // Damos 200 ms para que el evento salga antes de ir al checkout.
       if (pixelId && !e.metaKey && !e.ctrlKey && !e.shiftKey && e.button === 0) {
         e.preventDefault();

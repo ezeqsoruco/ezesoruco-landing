@@ -12,6 +12,9 @@ window.SITE_CONFIG = {
   // ID del píxel de Meta (solo números). Vacío = no se carga.
   metaPixelId: "3489952734544730",
 
+  // ID del proyecto de Microsoft Clarity (visitas y grabaciones). Vacío = no se carga.
+  clarityId: "zx0z4q44uz",
+
   // Fin de la preventa: 8/12/2026 23:59 hora de Argentina (UTC-3).
   // Es una fecha fija: no se reinicia al recargar.
   deadline: "2026-12-08T23:59:00-03:00",
