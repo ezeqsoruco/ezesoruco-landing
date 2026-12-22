@@ -38,16 +38,16 @@ window.SITE_CONFIG = {
   // Sección 2 · Galería: videos cortos. "video" es el .mp4 y "src" la imagen que se ve mientras carga.
   // Páginas propias: van con su nombre. Diseños de otros autores: SIEMPRE con "Inspiración · ..." (el texto al pie lo aclara).
   galeria: [
-    { video: "assets/video/galeria-fran.mp4", src: "assets/video/galeria-fran.webp", rubro: "Fran Barber · Barbería" },
-    { video: "assets/video/galeria-ref-dental.mp4", src: "assets/video/galeria-ref-dental.webp", rubro: "Inspiración · Odontología" },
-    { video: "assets/video/galeria-bor.mp4", src: "assets/video/galeria-bor.webp", rubro: "Bör · Cafetería" },
-    { video: "assets/video/galeria-ref-piel.mp4", src: "assets/video/galeria-ref-piel.webp", rubro: "Inspiración · Cuidado de la piel" },
-    { video: "assets/video/galeria-nina.mp4", src: "assets/video/galeria-nina.webp", rubro: "Nina · Uñas" },
-    { video: "assets/video/galeria-ref-comida.mp4", src: "assets/video/galeria-ref-comida.webp", rubro: "Inspiración · Comidas" },
-    { video: "assets/video/galeria-amelie.mp4", src: "assets/video/galeria-amelie.webp", rubro: "Amélie · Estética" },
-    { video: "assets/video/galeria-ref-moda.mp4", src: "assets/video/galeria-ref-moda.webp", rubro: "Inspiración · Moda" },
-    { video: "assets/video/galeria-giolitti.mp4", src: "assets/video/galeria-giolitti.webp", rubro: "Giolitti · Heladería" },
-    { video: "assets/video/galeria-ref-conservas.mp4", src: "assets/video/galeria-ref-conservas.webp", rubro: "Inspiración · Conservas" }
+    { video: "assets/video/galeria-fran.mp4", src: "assets/video/galeria-fran.webp", rubro: "Barbería" },
+    { video: "assets/video/galeria-ref-dental.mp4", src: "assets/video/galeria-ref-dental.webp", rubro: "Odontología" },
+    { video: "assets/video/galeria-bor.mp4", src: "assets/video/galeria-bor.webp", rubro: "Cafetería" },
+    { video: "assets/video/galeria-ref-piel.mp4", src: "assets/video/galeria-ref-piel.webp", rubro: "Cuidado de la piel" },
+    { video: "assets/video/galeria-nina.mp4", src: "assets/video/galeria-nina.webp", rubro: "Uñas" },
+    { video: "assets/video/galeria-ref-comida.mp4", src: "assets/video/galeria-ref-comida.webp", rubro: "Comidas" },
+    { video: "assets/video/galeria-amelie.mp4", src: "assets/video/galeria-amelie.webp", rubro: "Estética" },
+    { video: "assets/video/galeria-ref-moda.mp4", src: "assets/video/galeria-ref-moda.webp", rubro: "Moda" },
+    { video: "assets/video/galeria-giolitti.mp4", src: "assets/video/galeria-giolitti.webp", rubro: "Heladería" },
+    { video: "assets/video/galeria-ref-conservas.mp4", src: "assets/video/galeria-ref-conservas.webp", rubro: "Conservas" }
   ],
 
   // Sección 10 · Reseñas: SOLO testimonios reales (captura del mensaje + foto de perfil).

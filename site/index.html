@@ -26,10 +26,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261221h">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261221i">
   <script>document.documentElement.classList.add("js")</script>
-  <script src="assets/js/config.js?v=20261221h"></script>
-  <script src="assets/js/main.js?v=20261221h" defer></script>
+  <script src="assets/js/config.js?v=20261221i"></script>
+  <script src="assets/js/main.js?v=20261221i" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -48,7 +48,7 @@
         <a href="#bonos">Bonos</a>
         <a href="#faq">Preguntas</a>
       </nav>
-      <a class="btn btn--sm btn--ghost nav__cta" href="#temario" data-nav-cta>Ver el temario</a>
+      <a class="btn btn--sm btn--ghost nav__cta" href="#como-funciona" data-nav-cta>Ver cómo funciona</a>
     </div>
   </header>
 
@@ -82,13 +82,12 @@
     <section class="sec gallery" id="galeria" aria-labelledby="t-galeria">
       <div class="wrap">
         <p class="eyebrow rv"><span class="dot"></span>Galería</p>
-        <h2 class="h2 rv" id="t-galeria">Hasta dónde podés llegar con este método</h2>
-        <p class="lead rv">Desde una página simple hasta una con efectos y movimiento.</p>
+        <h2 class="h2 rv" id="t-galeria">Páginas que podés crear con este método</h2>
+        <p class="lead rv">Desde una simple hasta una con efectos y movimiento.</p>
       </div>
       <div class="marquee" data-marquee>
         <div class="marquee__track" data-gallery></div>
       </div>
-      <p class="gallery__note wrap">Las que dicen “Inspiración” son diseños de otros autores, como referencia de estilo. El resto son páginas creadas con este método.</p>
     </section>
 
     <!-- ============ 3 · DOLORES ============ -->
@@ -138,56 +137,26 @@
       </div>
     </section>
 
-    <!-- ============ 5 · TEMARIO ============ -->
-    <section class="sec syllabus" id="temario" aria-labelledby="t-temario">
-      <div class="wrap wrap--narrow">
-        <p class="eyebrow rv"><span class="dot"></span>Temario · 7 pasos</p>
-        <h2 class="h2 rv" id="t-temario">Lo que vas a aprender, paso a paso</h2>
-        <ol class="timeline" data-timeline>
-          <li class="tl__line" aria-hidden="true"><i data-tl-fill></i></li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 1</p>
-            <h3 class="tl__t">Claude desde cero</h3>
-            <p class="tl__d">Cuenta, plan e interfaz: arrancás con todo configurado, sin tutoriales sueltos.</p>
+    <!-- ============ 5 · CÓMO FUNCIONA ============ -->
+    <section class="sec flow" id="como-funciona" aria-labelledby="t-flujo">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="dot"></span>Cómo funciona</p>
+        <h2 class="h2 rv" id="t-flujo">Así trabaja tu página mientras vos atendés</h2>
+        <p class="lead rv">De la reserva a tu agenda, sin que toques el celular.</p>
+        <ul class="flow__list">
+          <li class="flow__item glass rv">
+            <video class="flow__video" src="assets/video/flujo-reserva.mp4" poster="assets/video/flujo-reserva.webp" muted loop playsinline preload="none" width="720" height="540" data-autoplay aria-label="Video: un cliente completa la reserva de un corte en la página de una barbería"></video>
+            <div class="flow__txt"><h3>Tu cliente reserva</h3><p>Elige servicio, día y horario desde tu página, a cualquier hora.</p></div>
           </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 2</p>
-            <h3 class="tl__t">Tu primer proyecto</h3>
-            <p class="tl__d">Cargás la info de tu negocio para que la IA acierte al primer intento.</p>
+          <li class="flow__item glass rv">
+            <video class="flow__video" src="assets/video/flujo-sena.mp4" poster="assets/video/flujo-sena.webp" muted loop playsinline preload="none" width="720" height="540" data-autoplay aria-label="Video: el cliente paga la seña con Mercado Pago y el pago queda acreditado"></video>
+            <div class="flow__txt"><h3>Te paga la seña</h3><p>Con Mercado Pago, en el momento.</p></div>
           </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 3</p>
-            <h3 class="tl__t">Fotos que muestran tu trabajo</h3>
-            <p class="tl__d">Creás con IA fotos profesionales de tu local y tus servicios, sin pagar fotógrafo.</p>
+          <li class="flow__item glass rv">
+            <video class="flow__video" src="assets/video/flujo-agenda.mp4" poster="assets/video/flujo-agenda.webp" muted loop playsinline preload="none" width="720" height="540" data-autoplay aria-label="Video: el turno con la seña paga aparece en Google Calendar"></video>
+            <div class="flow__txt"><h3>Te aparece en la agenda</h3><p>El turno queda en tu Google Calendar, con los datos del cliente y la seña paga.</p></div>
           </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 4</p>
-            <h3 class="tl__t">Videos que retienen a tus clientes</h3>
-            <p class="tl__d">Le das movimiento a tu página para que la gente se quede mirando y reserve.</p>
-          </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 5</p>
-            <h3 class="tl__t">Tu página, paso a paso</h3>
-            <p class="tl__d">La armás completa, con un diseño moderno que transmite confianza.</p>
-          </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 6</p>
-            <h3 class="tl__t">Que agende y venda</h3>
-            <p class="tl__d">Conectás WhatsApp, Google Calendar y Mercado Pago: cada reserva queda en tu agenda y con la seña cobrada.</p>
-          </li>
-          <li class="tl rv">
-            <span class="tl__node" aria-hidden="true"></span>
-            <p class="tl__day">Paso 7</p>
-            <h3 class="tl__t">Online para el mundo</h3>
-            <p class="tl__d">La publicás con tu propio dominio, lista para compartir y vender.</p>
-          </li>
-        </ol>
+        </ul>
       </div>
     </section>
 
@@ -263,6 +232,59 @@
       </div>
     </section>
 
+    <!-- ============ 5 · TEMARIO ============ -->
+    <section class="sec syllabus" id="temario" aria-labelledby="t-temario">
+      <div class="wrap wrap--narrow">
+        <p class="eyebrow rv"><span class="dot"></span>Temario · 7 pasos</p>
+        <h2 class="h2 rv" id="t-temario">Lo que vas a aprender, paso a paso</h2>
+        <ol class="timeline" data-timeline>
+          <li class="tl__line" aria-hidden="true"><i data-tl-fill></i></li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 1</p>
+            <h3 class="tl__t">Claude desde cero</h3>
+            <p class="tl__d">Cuenta, plan e interfaz: arrancás con todo configurado, sin tutoriales sueltos.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 2</p>
+            <h3 class="tl__t">Tu primer proyecto</h3>
+            <p class="tl__d">Cargás la info de tu negocio para que la IA acierte al primer intento.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 3</p>
+            <h3 class="tl__t">Fotos que muestran tu trabajo</h3>
+            <p class="tl__d">Creás con IA fotos profesionales de tu local y tus servicios, sin pagar fotógrafo.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 4</p>
+            <h3 class="tl__t">Videos que retienen a tus clientes</h3>
+            <p class="tl__d">Le das movimiento a tu página para que la gente se quede mirando y reserve.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 5</p>
+            <h3 class="tl__t">Tu página, paso a paso</h3>
+            <p class="tl__d">La armás completa, con un diseño moderno que transmite confianza.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 6</p>
+            <h3 class="tl__t">Que agende y venda</h3>
+            <p class="tl__d">Conectás WhatsApp, Google Calendar y Mercado Pago: cada reserva queda en tu agenda y con la seña cobrada.</p>
+          </li>
+          <li class="tl rv">
+            <span class="tl__node" aria-hidden="true"></span>
+            <p class="tl__day">Paso 7</p>
+            <h3 class="tl__t">Online para el mundo</h3>
+            <p class="tl__d">La publicás con tu propio dominio, lista para compartir y vender.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
     <!-- ============ 6 · BONOS ============ -->
     <section class="sec bonus" id="bonos" aria-labelledby="t-bonos">
       <div class="wrap">
@@ -296,6 +318,9 @@
           </article>
         </div>
         <p class="note rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Al completar la compra accedés al curso y a los 5 bonos.</p>
+        <div class="center bonus__cta rv">
+          <a class="btn btn--primary btn--xl magnetic" href="#" data-checkout="bonos"><span>Quiero el curso con los 5 bonos</span><svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
       </div>
     </section>
 

@@ -380,6 +380,16 @@
     } else { inView = true; start(); }
   }
 
+  /* ---------------- Videos cortos que se reproducen solos al verse ---------------- */
+  const autoVids = $$("video[data-autoplay]");
+  autoVids.forEach((v) => { v.muted = true; });
+  if (autoVids.length && !reduce && "IntersectionObserver" in window) {
+    const avo = new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => {
+      if (isIntersecting) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
+    }), { threshold: 0.35 });
+    autoVids.forEach((v) => avo.observe(v));
+  }
+
   /* ---------------- Reseñas ---------------- */
   const rev = $("[data-reviews]");
   if (rev) {
@@ -474,7 +484,7 @@
   /* ---------------- Barra fija (celular) + nav ---------------- */
   const buybar = $("[data-buybar]");
   const bonos = $("#bonos");
-  const temario = $("#temario");
+  const flujo = $("#como-funciona");
   const nav = $("#nav");
   const navCta = $("[data-nav-cta]");
   const inlineBuys = $$("[data-checkout]").filter((a) => !buybar || !buybar.contains(a));
@@ -483,22 +493,22 @@
   function updateChrome() {
     const vh = innerHeight;
     const pastBonos = bonos ? bonos.getBoundingClientRect().bottom < vh * 0.35 : false;
-    // La barra de compra aparece cuando empieza a verse el temario.
-    const atTemario = temario ? temario.getBoundingClientRect().top < vh * 0.8 : pastBonos;
+    // La barra de compra aparece cuando empieza a verse "Cómo funciona".
+    const atFlujo = flujo ? flujo.getBoundingClientRect().top < vh * 0.8 : pastBonos;
 
     if (buybar) {
       const buyVisible = inlineBuys.some((a) => { const r = a.getBoundingClientRect(); return r.top < vh && r.bottom > 0; });
-      const show = !isDesktop() && atTemario && !buyVisible;
+      const show = !isDesktop() && atFlujo && !buyVisible;
       buybar.classList.toggle("show", show);
       buybar.setAttribute("aria-hidden", String(!show));
       const a = $("a", buybar); if (a) a.tabIndex = show ? 0 : -1;
     }
-    if (navCta && atTemario !== navSwapped) {
-      navSwapped = atTemario;
-      navCta.textContent = atTemario ? "Acceder ahora" : "Ver el temario";
-      navCta.setAttribute("href", atTemario ? "#oferta" : "#temario");
-      navCta.classList.toggle("btn--primary", atTemario);
-      navCta.classList.toggle("btn--ghost", !atTemario);
+    if (navCta && atFlujo !== navSwapped) {
+      navSwapped = atFlujo;
+      navCta.textContent = atFlujo ? "Acceder ahora" : "Ver cómo funciona";
+      navCta.setAttribute("href", atFlujo ? "#oferta" : "#como-funciona");
+      navCta.classList.toggle("btn--primary", atFlujo);
+      navCta.classList.toggle("btn--ghost", !atFlujo);
     }
     const y = scrollY;
     // Se esconde al bajar y aparece al subir, con un umbral para que no titile.
