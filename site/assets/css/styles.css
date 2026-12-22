@@ -311,17 +311,18 @@ strong,b{font-weight:600;color:var(--text)}
 .shot__desk video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 
 /* 5 · Cómo funciona */
-.flow__list{display:grid;gap:52px;margin-top:44px}
+.flow__list{display:grid;gap:22px;margin-top:40px}
+.flow__win{position:relative}
 .flow__video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--bg-2)}
-.flow__txt{margin-top:20px}
-.flow__txt h3{font:700 clamp(25px,3.2vw,40px)/1.1 var(--f-display);letter-spacing:-.03em;text-wrap:balance}
-.flow__txt p{color:var(--muted);margin-top:12px;font-size:clamp(16px,1.4vw,18px);max-width:36ch}
+.flow__cap{position:absolute;left:8px;bottom:8px;z-index:2;display:flex;align-items:center;gap:9px;max-width:calc(100% - 16px);padding:5px 14px 5px 5px;border-radius:999px;background:rgba(14,12,22,.9);border:1px solid rgba(167,139,250,.4);box-shadow:0 10px 26px -8px rgba(0,0,0,.65)}
+.flow__n{flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(140deg,#A47DFF,#6E3FF0);color:#fff;font:800 15px/1 var(--f-display)}
+.flow__cap h3{font:700 16px/1.15 var(--f-display);letter-spacing:-.02em}
 @media (min-width:900px){
-  .flow__list{gap:72px;margin-top:64px}
-  .flow__item{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:52px;align-items:center}
-  .flow__txt{margin-top:0}
-  .flow__item:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
-  .flow__item:nth-child(even) .flow__win{order:2}
+  .flow__list{grid-template-columns:1fr 1fr;gap:28px;margin-top:52px}
+  .flow__item:first-child{grid-column:1/-1}
+  .flow__cap{left:16px;bottom:16px;gap:12px;max-width:calc(100% - 32px);padding:7px 22px 7px 7px}
+  .flow__n{width:38px;height:38px;font-size:19px}
+  .flow__cap h3{font-size:21px}
 }
 .bonus__cta{margin-top:36px}
 
