@@ -390,6 +390,30 @@
     autoVids.forEach((v) => avo.observe(v));
   }
 
+  /* ---------------- Recorrido: 3 pasos en un solo video ---------------- */
+  const tour = $("[data-tour]");
+  if (tour) {
+    const tv = $("[data-tour-video]", tour), steps = $$(".tour__step", tour), urlEl = $("[data-tour-url]", tour);
+    const from = steps.map((b) => Number(b.dataset.from));
+    const bars = steps.map((b) => $(".tour__bar i", b));
+    let cur = -1;
+    const paint = () => {
+      const t = tv.currentTime || 0, d = tv.duration || 21.3;
+      let i = 0; from.forEach((f, k) => { if (t >= f) i = k; });
+      if (i !== cur) {
+        cur = i;
+        steps.forEach((b, k) => { b.classList.toggle("is-on", k === i); b.setAttribute("aria-selected", String(k === i)); });
+        if (urlEl) urlEl.textContent = steps[i].dataset.url;
+      }
+      const end = from[i + 1] ?? d;
+      bars.forEach((bar, k) => { bar.style.width = k < i ? "100%" : k > i ? "0%" : Math.min(100, ((t - from[i]) / (end - from[i])) * 100) + "%"; });
+      if (!tv.paused) requestAnimationFrame(paint);
+    };
+    tv.addEventListener("play", () => requestAnimationFrame(paint));
+    tv.addEventListener("seeked", paint);
+    steps.forEach((b) => b.addEventListener("click", () => { tv.currentTime = Number(b.dataset.from) + 0.05; const p = tv.play(); if (p) p.catch(() => {}); }));
+  }
+
   /* ---------------- Reseñas ---------------- */
   const rev = $("[data-reviews]");
   if (rev) {

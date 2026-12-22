@@ -26,10 +26,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261222d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261222f">
   <script>document.documentElement.classList.add("js")</script>
   <script src="assets/js/config.js?v=20261222f"></script>
-  <script src="assets/js/main.js?v=20261222f" defer></script>
+  <script src="assets/js/main.js?v=20261222g" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -45,7 +45,7 @@
       </a>
       <nav class="nav__links" aria-label="Secciones">
         <a href="#temario">Temario</a>
-        <a href="#bonos">Bonos</a>
+        <a href="#bonos">Bonus</a>
         <a href="#faq">Preguntas</a>
       </nav>
       <a class="btn btn--sm btn--ghost nav__cta" href="#como-funciona" data-nav-cta>Ver cómo funciona</a>
@@ -143,29 +143,40 @@
         <p class="eyebrow rv"><span class="dot"></span>Cómo funciona</p>
         <h2 class="h2 rv" id="t-flujo">Así trabaja tu página mientras vos atendés</h2>
         <p class="lead rv">De la reserva a tu agenda, sin que toques el celular.</p>
-        <ol class="flow__list">
-          <li class="flow__item rv">
-            <div class="shot__win flow__win">
-              <div class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Tu página</span></div>
-              <video class="flow__video" src="assets/video/flujo-reserva-zoom.mp4" poster="assets/video/flujo-reserva-zoom.webp" muted loop playsinline preload="none" width="960" height="540" data-autoplay aria-label="Video: un cliente completa la reserva de un corte en la página de una barbería"></video>
-              <div class="flow__cap"><span class="flow__n" aria-hidden="true">1</span><h3>Tu cliente reserva</h3></div>
-            </div>
-          </li>
-          <li class="flow__item rv">
-            <div class="shot__win flow__win">
-              <div class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Mercado Pago</span></div>
-              <video class="flow__video" src="assets/video/flujo-sena-zoom.mp4" poster="assets/video/flujo-sena-zoom.webp" muted loop playsinline preload="none" width="960" height="540" data-autoplay aria-label="Video: el cliente paga la seña con Mercado Pago y el pago queda acreditado"></video>
-              <div class="flow__cap"><span class="flow__n" aria-hidden="true">2</span><h3>Te paga la seña</h3></div>
-            </div>
-          </li>
-          <li class="flow__item rv">
-            <div class="shot__win flow__win">
-              <div class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg>Google Calendar</span></div>
-              <video class="flow__video" src="assets/video/flujo-agenda-zoom.mp4" poster="assets/video/flujo-agenda-zoom.webp" muted loop playsinline preload="none" width="960" height="540" data-autoplay aria-label="Video: el turno con la seña paga aparece en Google Calendar"></video>
-              <div class="flow__cap"><span class="flow__n" aria-hidden="true">3</span><h3>Te aparece en la agenda</h3></div>
-            </div>
-          </li>
-        </ol>
+        <div class="tour rv" data-tour>
+          <div class="tour__steps" role="tablist" aria-label="Los 3 pasos">
+            <button class="tour__step is-on" type="button" data-step="0" data-from="0" data-url="Tu página"><span class="tour__bar"><i></i></span><span class="tour__lbl"><b>1</b> Tu cliente reserva</span></button>
+            <button class="tour__step" type="button" data-step="1" data-from="9.6" data-url="Mercado Pago"><span class="tour__bar"><i></i></span><span class="tour__lbl"><b>2</b> Te paga la seña</span></button>
+            <button class="tour__step" type="button" data-step="2" data-from="15.2" data-url="Google Calendar"><span class="tour__bar"><i></i></span><span class="tour__lbl"><b>3</b> Te aparece en la agenda</span></button>
+          </div>
+          <div class="shot__win flow__win">
+            <div class="shot__bar" aria-hidden="true"><span class="shot__dots"><i></i><i></i><i></i></span><span class="shot__url"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg><span data-tour-url>Tu página</span></span></div>
+            <video class="flow__video" src="assets/video/flujo-completo.mp4" poster="assets/video/flujo-completo.webp" muted loop playsinline preload="none" width="960" height="540" data-autoplay data-tour-video aria-label="Video: un cliente reserva un corte en la página de una barbería, paga la seña con Mercado Pago y el turno aparece en Google Calendar"></video>
+          </div>
+          <p class="tour__note">Todo pasa solo, también a las 3 de la mañana mientras dormís.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6 · LA CUENTA (lo que cuesta NO tenerla) ============ -->
+    <section class="sec cuenta" id="la-cuenta" aria-labelledby="t-cuenta">
+      <div class="wrap">
+        <p class="eyebrow rv"><span class="dot"></span>Hagamos la cuenta</p>
+        <h2 class="h2 rv" id="t-cuenta">Lo que te cuesta <span class="grad">NO</span> tener tu página</h2>
+        <p class="cuenta__ej rv">Ejemplo con una barbería. En tu estética o consultorio la cuenta es la misma: cambiá el corte por tu servicio.</p>
+        <div class="cuenta__big glass rv">
+          <p class="cuenta__k">Turnos que se te escapan por responder tarde</p>
+          <p class="cuenta__n">$245K <span>a</span> $327K</p>
+          <p class="cuenta__u">por mes, todos los meses</p>
+          <p class="cuenta__how">3 o 4 turnos perdidos por semana × un corte de $19.000.</p>
+        </div>
+        <ul class="ledger rv">
+          <li class="ledger__row"><span class="ledger__k">Pagar una app de turnos<small>todos los meses, y la página no es tuya</small></span><span class="ledger__v">$12K a $40K<small>por mes</small></span></li>
+          <li class="ledger__row"><span class="ledger__k">Pagarle a una agencia<small>y cada cambio se cobra aparte</small></span><span class="ledger__v">$830K a $2,5M<small>por la página</small></span></li>
+          <li class="ledger__row ledger__row--you"><span class="ledger__k">Armarla vos con el curso<small>en una tarde, y es tuya para siempre</small></span><span class="ledger__v"><span data-post-price>$27.990</span><small>un solo pago</small></span></li>
+        </ul>
+        <p class="cuenta__punch rv">Con <b>2 turnos</b> que dejes de perder, el curso ya se pagó solo.</p>
+        <p class="cuenta__src rv">Ejemplo con un corte de $19.000. Apps: precios publicados por apps de turnos para barberías en Argentina, diciembre de 2026. Agencia: USD 500 a 1.500 al dólar oficial de diciembre de 2026.</p>
       </div>
     </section>
 
@@ -173,17 +184,17 @@
     <section class="sec offer" id="oferta" aria-labelledby="t-oferta">
       <div class="wrap">
         <div class="offer__card">
-          <div class="offer__media rv" data-img="ofertaMockup" data-pending="Mockup del curso: pantalla con las clases y las tapas de los 5 bonos" data-alt="El aula del curso y una página de turnos con reservas por WhatsApp y pagos por Mercado Pago"></div>
+          <div class="offer__media rv" data-img="ofertaMockup" data-pending="Mockup del curso: pantalla con las clases y las tapas de los 5 bonus" data-alt="El aula del curso y una página de turnos con reservas por WhatsApp y pagos por Mercado Pago"></div>
           <div class="offer__body">
             <p class="tag promo-only rv"><span class="tag__pulse"></span>PREVENTA · 65% OFF hasta el 8 de diciembre</p>
             <h2 class="h2 h2--md rv" id="t-oferta">Empezá hoy a llenar tu agenda</h2>
             <ul class="checks rv">
               <li><span>Curso <b>Tu Web Profesional que agenda por vos 24/7</b> (7 pasos)</span><span class="checks__v"><s>$37.990</s></span></li>
-              <li><span>Bono 1 · La estructura de una página que vende</span><span class="checks__v"><s>$5.799</s></span></li>
-              <li><span>Bono 2 · 5 plantillas de páginas modernas</span><span class="checks__v"><s>$11.650</s></span></li>
-              <li><span>Bono 3 · 3 skills de Claude para páginas premium</span><span class="checks__v"><s>$6.999</s></span></li>
-              <li><span>Bono 4 · Meta + Claude: el sistema para multiplicar tus clientes</span><span class="checks__v"><s>$10.759</s></span></li>
-              <li><span>Bono 5 · Actualizaciones de por vida</span><span class="checks__v"><s>$7.450</s></span></li>
+              <li><span>Bonus 1 · La estructura de una página que vende</span><span class="checks__v"><s>$5.799</s></span></li>
+              <li><span>Bonus 2 · 5 plantillas de páginas modernas</span><span class="checks__v"><s>$11.650</s></span></li>
+              <li><span>Bonus 3 · 3 skills de Claude para páginas premium</span><span class="checks__v"><s>$6.999</s></span></li>
+              <li><span>Bonus 4 · Meta + Claude: el sistema para multiplicar tus clientes</span><span class="checks__v"><s>$10.759</s></span></li>
+              <li><span>Bonus 5 · Actualizaciones de por vida</span><span class="checks__v"><s>$7.450</s></span></li>
             </ul>
 
             <div class="price rv">
@@ -297,38 +308,61 @@
     <!-- ============ 6 · BONOS ============ -->
     <section class="sec bonus" id="bonos" aria-labelledby="t-bonos">
       <div class="wrap">
-        <p class="eyebrow rv"><span class="dot"></span>Bonos incluidos</p>
-        <h2 class="h2 rv" id="t-bonos">Además del curso, te llevás <span class="grad">5 bonos</span></h2>
+        <p class="eyebrow rv"><span class="dot"></span>Bonus incluidos</p>
+        <h2 class="h2 rv" id="t-bonos">Además del curso, te llevás <span class="grad">5 bonus</span></h2>
         <div class="boxes">
           <article class="box glass rv">
-            <div class="box__top"><span class="box__tag">Bono 1</span><span class="box__val"><s>$5.799</s> <em class="free">Gratis</em></span></div>
+            <div class="box__top"><span class="box__tag">Bonus 1</span><span class="box__val"><s>$5.799</s> <em class="free">Gratis</em></span></div>
             <h3 class="box__t">La estructura de una página que vende</h3>
             <p>Las secciones que no pueden faltar para que tu cliente compre.</p>
           </article>
           <article class="box glass rv">
-            <div class="box__top"><span class="box__tag">Bono 2</span><span class="box__val"><s>$11.650</s> <em class="free">Gratis</em></span></div>
+            <div class="box__top"><span class="box__tag">Bonus 2</span><span class="box__val"><s>$11.650</s> <em class="free">Gratis</em></span></div>
             <h3 class="box__t">5 plantillas de páginas modernas</h3>
             <p>No empezás de cero: elegís una y la adaptás a tu rubro.</p>
           </article>
           <article class="box glass rv">
-            <div class="box__top"><span class="box__tag">Bono 3</span><span class="box__val"><s>$6.999</s> <em class="free">Gratis</em></span></div>
+            <div class="box__top"><span class="box__tag">Bonus 3</span><span class="box__val"><s>$6.999</s> <em class="free">Gratis</em></span></div>
             <h3 class="box__t">3 skills de Claude para páginas premium</h3>
             <p>Instrucciones que se instalan en Claude para que diseñe a nivel profesional y te diferencies de tu competencia.</p>
           </article>
           <article class="box glass rv">
-            <div class="box__top"><span class="box__tag">Bono 4</span><span class="box__val"><s>$10.759</s> <em class="free">Gratis</em></span></div>
+            <div class="box__top"><span class="box__tag">Bonus 4</span><span class="box__val"><s>$10.759</s> <em class="free">Gratis</em></span></div>
             <h3 class="box__t">Meta + Claude: el sistema para multiplicar tus clientes</h3>
             <p>Aprendé a conseguir clientes nuevos ganando visibilidad y alcance en Instagram y Facebook.</p>
           </article>
           <article class="box glass rv box--wide">
-            <div class="box__top"><span class="box__tag">Bono 5</span><span class="box__val"><s>$7.450</s> <em class="free">Gratis</em></span></div>
+            <div class="box__top"><span class="box__tag">Bonus 5</span><span class="box__val"><s>$7.450</s> <em class="free">Gratis</em></span></div>
             <h3 class="box__t">Actualizaciones de por vida</h3>
             <p>La IA cambia todos los meses y vos recibís las clases nuevas sin pagar de nuevo.</p>
           </article>
         </div>
-        <p class="note rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Al completar la compra accedés al curso y a los 5 bonos.</p>
+        <p class="note rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M8 2v4M16 2v4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Al completar la compra accedés al curso y a los 5 bonus.</p>
         <div class="center bonus__cta rv">
-          <a class="btn btn--primary btn--xl magnetic" href="#" data-checkout="bonos"><span>Quiero el curso con los 5 bonos</span><svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a class="btn btn--primary btn--xl magnetic" href="#" data-checkout="bonos"><span>Quiero el curso con los 5 bonus</span><svg class="btn__ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7 · ESTO NO ES / SÍ ES ============ -->
+    <section class="sec noes" id="no-es" aria-labelledby="t-noes">
+      <div class="wrap">
+        <h2 class="h2 h2--md rv" id="t-noes">Para que no haya sorpresas</h2>
+        <div class="noes__grid">
+          <div class="noes__col glass rv">
+            <p class="noes__h noes__h--no">Esto NO es</p>
+            <ul class="noes__list noes__list--no">
+              <li>Una app que pagás todos los meses.</li>
+              <li>Una plantilla igual a la de todos.</li>
+              <li>Teoría: en cada paso terminás algo hecho.</li>
+              <li>Para programadores: no necesitás saber programar.</li>
+            </ul>
+          </div>
+          <div class="noes__col noes__col--si glass rv">
+            <p class="noes__h noes__h--si">Esto SÍ es</p>
+            <p class="noes__si">Tu página, con tus fotos y tus precios, que <b>toma turnos, cobra la seña y te anota en Google Calendar</b>.</p>
+            <p class="noes__costs">Lo que sí vas a pagar aparte: el hosting, el dominio, la comisión de Mercado Pago y el plan pago de Claude.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -368,8 +402,8 @@
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Necesito saber programar?<i></i></button></h3><div class="acc__panel"><div><p>No. Empezamos desde cero y la IA escribe el código por vos; vos solo le decís qué querés.</p></div></div></div>
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Necesito pagar Claude?<i></i></button></h3><div class="acc__panel"><div><p><strong>Sí, y es importante que lo sepas antes de comprar:</strong> para crear tu página necesitás la versión paga de Claude. Con la versión gratuita no vas a poder hacer el curso. En el paso 1 te muestro qué plan conviene y cómo contratarlo.</p></div></div></div>
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Qué herramientas necesito y cuánto cuestan?<i></i></button></h3><div class="acc__panel"><div><p>Claude, la IA con la que creamos las páginas, requiere un plan pago mensual; en el curso te muestro cuál conviene. Las herramientas de imágenes y videos tienen versión gratuita con un límite de uso; solo pagás si lo superás. El dominio propio (tunegocio.com) tiene un costo anual aparte. Estas herramientas se pagan directo a cada empresa y no están incluidas en el precio del curso.</p></div></div></div>
-          <div class="acc__item rv"><h3><button aria-expanded="false">¿Cuándo tengo acceso?<i></i></button></h3><div class="acc__panel"><div><p>Apenas completás la compra. Te llega un correo con el acceso al curso y a los 5 bonos.</p></div></div></div>
-          <div class="acc__item rv"><h3><button aria-expanded="false">¿Por qué comprar ahora?<i></i></button></h3><div class="acc__panel"><div><p class="promo-only">Porque el 65% OFF es solo hasta el 8 de diciembre. Después el descuento baja al 50% y sube a <span data-post-price>$27.990</span>.</p><p class="expired-only">Porque hoy tenés el 65% OFF: pagás <span data-post-price>$27.990</span> en lugar de $80.647, con el curso y los 5 bonos incluidos.</p></div></div></div>
+          <div class="acc__item rv"><h3><button aria-expanded="false">¿Cuándo tengo acceso?<i></i></button></h3><div class="acc__panel"><div><p>Apenas completás la compra. Te llega un correo con el acceso al curso y a los 5 bonus.</p></div></div></div>
+          <div class="acc__item rv"><h3><button aria-expanded="false">¿Por qué comprar ahora?<i></i></button></h3><div class="acc__panel"><div><p class="promo-only">Porque el 65% OFF es solo hasta el 8 de diciembre. Después el descuento baja al 50% y sube a <span data-post-price>$27.990</span>.</p><p class="expired-only">Porque hoy tenés el 65% OFF: pagás <span data-post-price>$27.990</span> en lugar de $80.647, con el curso y los 5 bonus incluidos.</p></div></div></div>
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Y si no me gusta?<i></i></button></h3><div class="acc__panel"><div><p>Tenés 7 días desde tu compra para probarlo. Si no es para vos, pedís la devolución del 100% de tu dinero.</p></div></div></div>
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Sirve para mi rubro?<i></i></button></h3><div class="acc__panel"><div><p>Sí. El método funciona para servicios, comercios, profesionales y tiendas.</p></div></div></div>
           <div class="acc__item rv"><h3><button aria-expanded="false">¿Puedo cobrar por las páginas que haga?<i></i></button></h3><div class="acc__panel"><div><p>Sí. Las páginas que hagas son tuyas y podés ofrecer este servicio a otros negocios.</p></div></div></div>
