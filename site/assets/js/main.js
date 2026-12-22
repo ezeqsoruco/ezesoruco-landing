@@ -275,15 +275,25 @@
             <span class="shot__dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <span class="shot__url ${it.rubro ? "" : "is-pending"}">${lock}${it.rubro ? esc(it.rubro) : "[PENDIENTE: rubro]"}</span>
           </div>
-          <div class="shot__desk">${media(it.src, `Captura ${i + 1} · desktop + celular`, `config.js → galeria[${i}]`, it.rubro ? `Página para ${it.rubro}` : "Página creada con el método")}</div>
+          <div class="shot__desk">${it.video ? `<video src="${esc(it.video)}" poster="${esc(it.src || "")}" muted loop playsinline preload="none" width="720" height="394" ${clone ? "" : `aria-label="Video de la página de ${esc(it.rubro)}"`}></video>` : media(it.src, `Captura ${i + 1} · desktop + celular`, `config.js → galeria[${i}]`, it.rubro ? `Página para ${it.rubro}` : "Página creada con el método")}</div>
         </div>
       </figure>`;
     gal.innerHTML = items.map((it, i) => card(it, i)).join("") + items.map((it, i) => card(it, i, true)).join("");
     guardImages(gal);
     $$("img", gal).forEach((img) => { img.draggable = false; });
 
+    // Videos: se cargan y reproducen solo cuando la tarjeta está en pantalla.
+    const vids = $$("video", gal);
+    vids.forEach((v) => { v.muted = true; });
+    if (vids.length && !reduce && "IntersectionObserver" in window) {
+      const vio = new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => {
+        if (isIntersecting) { const p = v.play(); if (p) p.catch(() => {}); } else v.pause();
+      }), { threshold: 0.15 });
+      vids.forEach((v) => vio.observe(v));
+    }
+
     // Movimiento: avanza solo y se puede arrastrar (dedo o mouse) con inercia.
-    const SPEED = reduce ? 0 : 40;          // px por segundo en modo automático
+    const SPEED = reduce ? 0 : 28;          // px por segundo en modo automático
     let x = 0, loopW = 0, vel = 0, dragging = false, hovering = false, inView = false;
     let startX = 0, startY = 0, startOff = 0, lastX = 0, lastT = 0, axis = null, raf = 0, prevT = 0;
 

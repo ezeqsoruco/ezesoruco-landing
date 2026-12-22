@@ -35,18 +35,14 @@ window.SITE_CONFIG = {
     ofertaMockup: "assets/img/oferta-mockup.webp?v=20261221f"
   },
 
-  // Sección 2 · Galería: capturas de páginas creadas con el método.
-  // Se muestran en este orden. Agregá, quitá o reordená libremente. Originales en /originales.
+  // Sección 2 · Galería: videos cortos de páginas creadas con el método (SOLO páginas propias).
+  // "video" es el .mp4 y "src" la imagen que se ve mientras carga. Sin "video" se muestra la imagen sola.
   galeria: [
-    { src: "assets/img/galeria/franbarber_1.webp", rubro: "Fran Barber · Barbería" },
-    { src: "assets/img/galeria/franbarber_2.webp", rubro: "Fran Barber · Barbería" },
-    { src: "assets/img/galeria/kika_1.webp", rubro: "Nails Kika · Uñas" },
-    { src: "assets/img/galeria/kika_reserva.webp", rubro: "Nails Kika · Uñas" },
-    { src: "assets/img/galeria/giolitti_1.webp", rubro: "Giolitti · Heladería" },
-    { src: "assets/img/galeria/giolitti_4.webp", rubro: "Giolitti · Heladería" },
-    { src: "assets/img/galeria/bor_1.webp", rubro: "Bör · Cafetería" },
-    { src: "assets/img/galeria/bor_2.webp", rubro: "Bör · Cafetería" },
-    { src: "assets/img/galeria/bor_3.webp", rubro: "Bör · Cafetería" }
+    { video: "assets/video/galeria-fran.mp4", src: "assets/video/galeria-fran.webp", rubro: "Fran Barber · Barbería" },
+    { video: "assets/video/galeria-amelie.mp4", src: "assets/video/galeria-amelie.webp", rubro: "Amélie · Estética" },
+    { video: "assets/video/galeria-bor.mp4", src: "assets/video/galeria-bor.webp", rubro: "Bör · Cafetería" },
+    { video: "assets/video/galeria-nina.mp4", src: "assets/video/galeria-nina.webp", rubro: "Nina · Uñas" },
+    { video: "assets/video/galeria-giolitti.mp4", src: "assets/video/galeria-giolitti.webp", rubro: "Giolitti · Heladería" }
   ],
 
   // Sección 10 · Reseñas: SOLO testimonios reales (captura del mensaje + foto de perfil).
