@@ -569,6 +569,9 @@ strong,b{font-weight:600;color:var(--text)}
 /* ===== Lugares con el 65% OFF ===== */
 .cupos{display:flex;align-items:center;gap:10px;margin-top:14px;padding:10px 14px;border-radius:12px;background:rgba(245,158,11,.1);border:1px solid rgba(245,158,11,.35);color:#FCD34D;font:600 14.5px/1.35 var(--f-body)}
 .cupos[hidden]{display:none}
+.offer .price{text-align:center}
+.offer .cupos:not([hidden]){display:block;text-wrap:balance}
+.offer .cupos__dot{display:inline-block;margin-right:9px;vertical-align:.08em}
 .cupos__dot{flex:none;width:9px;height:9px;border-radius:50%;background:#F59E0B;box-shadow:0 0 0 0 rgba(245,158,11,.6);animation:cupos 1.8s infinite}
 .cupos--final{justify-content:center;max-width:420px;margin:16px auto 0}
 .cupos--fin{background:rgba(255,255,255,.05);border-color:var(--line);color:var(--muted)}
