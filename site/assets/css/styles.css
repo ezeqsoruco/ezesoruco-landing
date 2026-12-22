@@ -291,6 +291,7 @@ strong,b{font-weight:600;color:var(--text)}
 /* 2 · Galería */
 .gallery{padding-bottom:clamp(70px,9vw,120px)}
 .marquee{margin-top:28px;padding:16px 0 40px;overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.gallery__note{font-size:13.5px;line-height:1.5;color:var(--muted)}
 .marquee.is-dragging{cursor:grabbing}
 .marquee__track{display:flex;gap:22px;width:max-content;will-change:transform}
 .marquee img{-webkit-user-drag:none;pointer-events:none}
@@ -310,7 +311,7 @@ strong,b{font-weight:600;color:var(--text)}
 .shot__desk video{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 
 /* 3 · Dolores */
-.pains .lead,.transform .lead{font:600 clamp(20px,3vw,28px)/1.3 var(--f-display);color:var(--acc-3);letter-spacing:-.02em}
+.gallery .lead,.pains .lead,.transform .lead{font:600 clamp(20px,3vw,28px)/1.3 var(--f-display);color:var(--acc-3);letter-spacing:-.02em}
 .bento{display:grid;gap:14px;margin-top:44px}
 .card{padding:26px 24px 28px}
 .card__n{display:block;font:500 12px/1 var(--f-mono);color:var(--acc-2);letter-spacing:.08em}
